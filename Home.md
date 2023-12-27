@@ -1,1 +1,1 @@
-<b>Welcome to the TestFramework wiki!</b>
+Welcome to the TestFramework wiki!
